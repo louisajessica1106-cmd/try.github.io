@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TLI – Taipei Language Institute | Learn Chinese</title>
+  <meta name="description"
+    content="Taipei Language Institute (TLI) – the world's first school to teach Chinese to foreigners, founded in 1956. Explore our courses and connect with us today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-zh">台</span>
+        <div class="logo-text">
+          <span class="logo-title">TLI</span>
+          <span class="logo-sub">Taipei Language Institute</span>
+        </div>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#" class="nav-item" id="btn-about" data-modal="aboutModal">About</a>
+        <a href="#" class="nav-item" id="btn-courses" data-modal="coursesModal">Course Information</a>
+        <a href="#" class="nav-item" id="btn-connect" data-modal="connectModal">TLI Connect</a>
+        <a href="#" class="nav-item" id="btn-contact" data-modal="contactModal">Contact</a>
+        <a href="#" class="nav-item" id="btn-others" data-modal="othersModal">Others</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Since 1956 · The Pioneer in Chinese Language Education</p>
+      <h1 class="hero-title">Speak Chinese.<br />Open the World.</h1>
+      <p class="hero-desc">Learn Mandarin from the world's first institution dedicated to teaching Chinese to
+        foreigners. Expert faculty, proven methods, lifelong fluency.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" data-modal="coursesModal" id="hero-courses-btn">Explore Courses</button>
+        <button class="btn-ghost" data-modal="aboutModal" id="hero-about-btn">Our Story</button>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS STRIP ===== -->
+  <section class="stats-strip">
+    <div class="stat-item">
+      <span class="stat-number">1956</span>
+      <span class="stat-label">Founded</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">70+</span>
+      <span class="stat-label">Years of Excellence</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">1st</span>
+      <span class="stat-label">Chinese School for Foreigners</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">Global</span>
+      <span class="stat-label">Alumni Network</span>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <p class="section-eyebrow">Why Choose TLI</p>
+      <h2 class="section-title">A Legacy of Language Mastery</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🎓</div>
+        <h3>Expert Faculty</h3>
+        <p>Trained linguists, native Chinese instructors, and experienced international language educators.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📖</div>
+        <h3>Proven Methods</h3>
+        <p>Curriculum refined over seven decades to maximize fluency and cultural understanding.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌏</div>
+        <h3>Cultural Immersion</h3>
+        <p>Go beyond vocabulary — embrace Chinese culture, etiquette, and authentic communication.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>Global Community</h3>
+        <p>Join a worldwide network of TLI graduates who have built careers across Asia and beyond.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BAND ===== -->
+  <section class="cta-band">
+    <div class="cta-content">
+      <h2>Ready to Begin Your Journey?</h2>
+      <p>Connect with us today and take the first step toward Mandarin fluency.</p>
+      <button class="btn-pink" data-modal="contactModal" id="cta-contact-btn">Get in Touch</button>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <span class="logo-zh">台</span>
+      <span class="footer-title">TLI · Taipei Language Institute</span>
+    </div>
+    <p class="footer-copy">© 2024 Taipei Language Institute. All rights reserved.</p>
+  </footer>
+
+  <!-- ============================================================
+       MODALS
+  ============================================================ -->
+
+  <!-- About Modal -->
+  <div class="modal-overlay" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+    <div class="modal">
+      <button class="modal-close" data-close="aboutModal" aria-label="Close">✕</button>
+      <div class="modal-icon">🏛️</div>
+      <h2 class="modal-title" id="aboutTitle">About TLI</h2>
+      <div class="modal-divider"></div>
+      <p class="modal-body">
+        TLI (Taipei Language Institute) was founded in New Jersey, USA, in 1956 as Missionary Language Institute, and
+        the Taipei center was also established in the same year as the <strong>first school in the world to teach
+          foreigners Chinese</strong>. The faculty comprised of linguists, Chinese and foreign instructors and
+        experienced Chinese teachers.
+      </p>
+    </div>
+  </div>
+
+  <!-- Courses Modal -->
+  <div class="modal-overlay" id="coursesModal" role="dialog" aria-modal="true" aria-labelledby="coursesTitle">
+    <div class="modal">
+      <button class="modal-close" data-close="coursesModal" aria-label="Close">✕</button>
+      <div class="modal-icon">📚</div>
+      <h2 class="modal-title" id="coursesTitle">Course Information</h2>
+      <div class="modal-divider"></div>
+      <div class="course-list">
+        <div class="course-item">
+          <span class="course-badge">Beginner</span>
+          <div>
+            <h4>Mandarin Pronunciation</h4>
+            <p>Pinyin, tones, everyday phrases and basic conversation for absolute beginners.</p>
+          </div>
+        </div>
+        <div class="course-item">
+          <span class="course-badge">Intermediate</span>
+          <div>
+            <h4>Conversational Mandarin</h4>
+            <p>Build fluency through structured dialogues, reading comprehension and grammar.</p>
+          </div>
+        </div>
+        <div class="course-item">
+          <span class="course-badge">Advanced</span>
+          <div>
+            <h4>Business Chinese</h4>
+            <p>Professional vocabulary, formal writing and cross-cultural business communication.</p>
+          </div>
+        </div>
+        <div class="course-item">
+          <span class="course-badge">Intensive</span>
+          <div>
+            <h4>Intensive Immersion Program</h4>
+            <p>Full-day immersive learning for rapid proficiency gains in a short timeframe.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TLI Connect Modal -->
+  <div class="modal-overlay" id="connectModal" role="dialog" aria-modal="true" aria-labelledby="connectTitle">
+    <div class="modal">
+      <button class="modal-close" data-close="connectModal" aria-label="Close">✕</button>
+      <div class="modal-icon">🌐</div>
+      <h2 class="modal-title" id="connectTitle">TLI Connect</h2>
+      <div class="modal-divider"></div>
+      <p class="modal-body">TLI Connect is our global alumni and learner community platform — a space to network with
+        fellow Mandarin learners, share resources, find language exchange partners, and stay updated on TLI events
+        worldwide.</p>
+      <div class="connect-links">
+        <div class="connect-card">
+          <span>💬</span>
+          <div>
+            <strong>Language Exchange</strong>
+            <p>Find native speakers for practice sessions</p>
+          </div>
+        </div>
+        <div class="connect-card">
+          <span>📅</span>
+          <div>
+            <strong>Events & Webinars</strong>
+            <p>Join cultural workshops and live classes</p>
+          </div>
+        </div>
+        <div class="connect-card">
+          <span>🎓</span>
+          <div>
+            <strong>Alumni Network</strong>
+            <p>Connect with TLI graduates worldwide</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Modal -->
+  <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <div class="modal">
+      <button class="modal-close" data-close="contactModal" aria-label="Close">✕</button>
+      <div class="modal-icon">📞</div>
+      <h2 class="modal-title" id="contactTitle">Contact Us</h2>
+      <div class="modal-divider"></div>
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-avatar">JW</div>
+          <div class="contact-details">
+            <p class="contact-name">Jessica Wijaya</p>
+            <a class="contact-phone" href="tel:0976161476">0976 161 476</a>
+          </div>
+        </div>
+      </div>
+      <p class="modal-body" style="margin-top:1.5rem; text-align:center; font-size:0.9rem;">Feel free to reach out for
+        enrollment inquiries, course details, or any questions about TLI.</p>
+    </div>
+  </div>
+
+  <!-- Others Modal -->
+  <div class="modal-overlay" id="othersModal" role="dialog" aria-modal="true" aria-labelledby="othersTitle">
+    <div class="modal">
+      <button class="modal-close" data-close="othersModal" aria-label="Close">✕</button>
+      <div class="modal-icon">✨</div>
+      <h2 class="modal-title" id="othersTitle">More from TLI</h2>
+      <div class="modal-divider"></div>
+      <div class="others-grid">
+        <div class="others-item">
+          <span>📰</span>
+          <strong>Newsletter</strong>
+          <p>Monthly tips, culture insights and student spotlights</p>
+        </div>
+        <div class="others-item">
+          <span>🗺️</span>
+          <strong>Study Abroad</strong>
+          <p>Partner programs for immersive Taiwan study experiences</p>
+        </div>
+        <div class="others-item">
+          <span>📱</span>
+          <strong>TLI App</strong>
+          <p>Practice on the go with our interactive learning app</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
